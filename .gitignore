@@ -1,3 +1,22 @@
+# 보안 (필수 제외)
+popn_homepage_scraper/cookie.txt
+
+# 임시 파일 및 로그
+tree.txt
+notion/missing_images.txt
+
+# 개인 IDE 설정
 .vscode/
-/popn_homepage_scraper/cookie.txt
-/popn_homepage_scraper/wiki.csv
+
+# 파이썬 캐시 및 가상환경 (기본 권장)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# 대용량 이미지 폴더 (GitHub Raw URL로 노션에 연동 중이라면 아래 줄 주석 처리)
+popn_homepage_scraper/images/
+
+# 스크래핑 결과 데이터 (GitHub Actions에서 저장소 내 CSV를 직접 갱신한다면 주석 유지)
+# *.csv
